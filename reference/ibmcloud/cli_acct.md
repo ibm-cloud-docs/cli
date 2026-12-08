@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-05-01"
+lastupdated: "2026-12-08"
 
 keywords: cli, ibmcloud account cli, managing accounts cli, managing users cli, account, account update command
 
@@ -163,7 +163,7 @@ ibmcloud account audit-logs [--user-name USER_NAME] [--object-type OBJECT_TYPE] 
 {: #ibmcloud_account_users}
 
 Displays users that are associated with the account. To view the required permissions to run this command,
-see [Retrieve users in the account](/apidocs/user-management#list-users).
+see [Retrieve users in the account](/docs/apis/user-management#list-users).
 ```bash
 ibmcloud account users [-c, --account-id ACCOUNT_ID]
 ```
